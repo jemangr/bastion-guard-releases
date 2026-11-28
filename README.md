@@ -26,12 +26,12 @@
     <img src="https://img.shields.io/badge/More_Apps-jemangr.app-f59e0b?style=for-the-badge" alt="jemangr.app" />
   </a>
   <a href="https://github.com/jemangr/bastion-guard-releases/releases">
-    <img src="https://img.shields.io/badge/Releases-v1.2.0-22c55e?style=for-the-badge" alt="GitHub Releases" />
+    <img src="https://img.shields.io/badge/Releases-v1.3.0-22c55e?style=for-the-badge" alt="GitHub Releases" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v1.2.0-brightgreen" alt="Version v1.2.0" />
+  <img src="https://img.shields.io/badge/Version-v1.3.0-brightgreen" alt="Version v1.3.0" />
   <img src="https://img.shields.io/badge/Package-app.jemangr.bastionguard-blue" alt="Package app.jemangr.bastionguard" />
   <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-purple" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/Languages-EL%20%7C%20EN-gold" alt="Languages EL | EN" />
@@ -50,61 +50,34 @@ Always get the latest official Android APK build from this permanent direct link
 
 ---
 
-## ✨ Key Highlights (`v1.2.0 — Cel-Shaded Graphics Overhaul`)
+## ✨ Key Highlights (`v1.3.0 — 5 Biomes, 3 Heroes & Build Signposts Overhaul`)
 
-- 🎨 **Hand-Painted Cel-Shaded Graphics Overhaul:**
-  - 16 custom-rendered fortress towers across 4 tiers with genuine stone masonry blocks, wood grain timber posts, iron bracing, gears, and pulsating crystals.
-  - Hand-painted scenic biomes with organic cobblestone pathways, cart ruts, and earthen embankments.
-  - High-definition hero card and wooden carved HUD capsules with golden filigree.
-- 🏹 **4 Core Tower Archetypes with 4 Upgrade Tiers (16 unique visual towers):**
-  - **Longbow / Ballista:** Rapid single-target arrows. Excellent against swift and flying enemies.
-  - **Catapult / Mortar:** Heavy parabolic artillery with devastating AoE crater blasts.
-  - **Rune Spire (Frost & Lightning):** Freezing frost slow aura + chain lightning zapping up to 4 targets.
-  - **Guard Barracks:** Deploys 3 armored swordsmen onto the road to rally, stall, and tank enemies in melee!
-- 👑 **Movable Hero Commander (Sir Valerius the Shield):**
-  - Reposition Sir Valerius anywhere on the field in real time.
-  - Active ultimate power: **Earth Shockwave** (stuns all enemies in a 185px radius and deals seismic damage).
-- ⚔️ **Mythic Enemy Hordes (Zero Goblins):**
-  - Skeleton Scouts, Orc Berserkers, Flying Shadow Chimeras (bypass ground barricades), Iron Trolls, and the colossal **Abyssal Wyrm Dragon** Apex Boss!
-- 🗺️ **5 Hand-Crafted Campaign Chapters:**
-  - *The Whispering Defile*, *Ironwood Crossroad*, *Sunken Causeway*, *Dragon's Throat*, and *The Citadel Apex*.
-- ⭐ **The Bastion Forge & Armory Vault:**
-  - Earn 3-star ratings across battles and invest Stars in permanent skill trees (Archery, Mortars, Arcane, Barracks, Commander).
-- 📺 **Smart & Fair Monetization Engine (`window.BastionGuardAds`):**
-  - Rewarded Video options: Double Victory Gold & Stars, Emergency Citadel Reinforcements, Daily Armory Vault spin, and Tower Overcharge Runes.
-  - FTUE grace period (6 minutes) and smart cooldown for interstitials.
-- 📱 **Standalone Android APK:**
-  - 100% offline gameplay, hardware-accelerated WebView, offline Greek cartoon font `GameDisplay` (`M PLUS Rounded 1c`), zero external Gradle/Node dependencies.
+- 🎨 **5 Full-Bleed Painted Biomes (`1280×640`) & Clean `BiRefNet v2` Towers:**
+  - Seamless painted maps across *The Whispering Defile*, *Ironwood Crossroad*, *Mystic Swamp*, *Molten Volcano*, and *Citadel Courtyards* — with illustrated wooden **Build Signposts** & pulsing golden rings centered cleanly on every pad.
+  - 4 upgradeable tower trees (**Archer**, **Mortar**, **Rune Spire**, **Guard Barracks**) with clean cutouts and additive glow VFX (Dragon Fire, Arcane Lightning, Seismic Shockwave).
+- 👑 **3 Playable Hero Commanders:** **Sir Valerius** (Earth Shockwave), **Archmage Lyra** (Frost Burst / Arcane Nova), and **Ranger Kaelen** (Piercing Arrow Rain).
+- 🗺️ **15-Chapter Campaign + Endless Horde Mode:** Progress across all 5 realms (with Boss battles on Ch. 6, 12, and 15) plus 7-Day Guard Supplies and localized Greek/English Codex & Forge.
+- 📱 **Standalone Android APK:** 100% offline gameplay, hardware-accelerated WebView, bundled `M PLUS Rounded 1c` Greek/Latin font, and Trilogy Showcase integration.
 
 ---
 
-## 📸 Screenshots Gallery (v1.2.0 Cel-Shaded)
+## 📸 Screenshots Gallery (`v1.3.0`)
 
-### 🇬🇧 English UI
-| 1. Tactical Battlefield & Build Nodes | 2. Full Fortress Defense & Barracks Squad |
+| 1. Ch.1 Painted Defile & Build Signposts (EL) | 2. Ch.1 Dragon Fire & Barracks Defense (EL) |
 | :---: | :---: |
-| <img src="screenshots/bg_01_battlefield.webp" width="360" alt="Tactical Battlefield & Build Nodes" /> | <img src="screenshots/bg_02_combat_towers.webp" width="360" alt="Full Fortress Defense with Towers & Soldiers" /> |
+| <img src="screenshots/bg_v130_ch1_clean_el.png" width="380" alt="Bastion Guard Ch.1 Clean Biome" /> | <img src="screenshots/bg_v130_combat_dragon_el.png" width="380" alt="Dragon Boss Combat" /> |
 
-| 3. Hero Earth Shockwave Stun | 4. The Bastion Forge Star Upgrades |
+| 3. Ch.7 Mystic Swamp & Archmage Lyra (EL) | 4. Ch.10 Molten Volcano & Ranger Kaelen (EN) |
 | :---: | :---: |
-| <img src="screenshots/bg_03_hero_shockwave.webp" width="360" alt="Hero Sir Valerius Earth Shockwave Ultimate" /> | <img src="screenshots/bg_04_forge_upgrades.webp" width="360" alt="Star Upgrades in the Bastion Forge" /> |
+| <img src="screenshots/bg_v130_ch7_swamp_lyra_el.png" width="380" alt="Mystic Swamp & Archmage Lyra" /> | <img src="screenshots/bg_v130_ch10_volcano_en.png" width="380" alt="Volcano & Ranger Kaelen" /> |
 
-| 5. Wyrm Dragon Apex Boss Battle | 6. Radial Build Menu & Empty Stone Pads |
+| 5. Ch.13 Citadel Courtyards (EN) | 6. 15-Chapter Campaign & 3 Heroes (EL) |
 | :---: | :---: |
-| <img src="screenshots/bg_07_dragon_boss_battle_en.webp" width="360" alt="Wyrm Dragon Apex Boss Battle" /> | <img src="screenshots/bg_empty_pad_radial_build_menu_en.webp" width="360" alt="Radial Build Menu on Empty Stone Pad" /> |
+| <img src="screenshots/bg_v130_ch13_citadel_en.png" width="380" alt="Citadel Courtyards" /> | <img src="screenshots/bg_v130_campaign_el.png" width="380" alt="Campaign & Hero Selector" /> |
 
-### 🇬🇷 Ελληνικό UI
-| 1. Τακτικό Πεδίο Μάχης & Κόμβοι | 2. Πλήρης Άμυνα & Τάγμα Φρουράς |
+| 7. Bastion Forge Star Upgrades (EN) | 8. 7-Day Daily Supplies (EL) |
 | :---: | :---: |
-| <img src="screenshots/bg_01_battlefield_el.webp" width="360" alt="Τακτικό Πεδίο Μάχης & Κόμβοι" /> | <img src="screenshots/bg_02_combat_towers_el.webp" width="360" alt="Πλήρης Άμυνα με Πύργους & Στρατιώτες" /> |
-
-| 3. Σεισμικό Κύμα Ήρωα (Earth Shockwave) | 4. Το Σιδηρουργείο του Προπυργίου (Upgrades) |
-| :---: | :---: |
-| <img src="screenshots/bg_03_hero_shockwave_el.webp" width="360" alt="Σεισμικό Κύμα Ήρωα Σερ Βαλέριου" /> | <img src="screenshots/bg_04_forge_upgrades_el.webp" width="360" alt="Αναβαθμίσεις Αστεριών στο Σιδηρουργείο" /> |
-
-| 5. Αναμέτρηση με τον Δράκο Wyrm (Boss Wave) | 6. Κυκλικό Μενού & Πέτρινες Βάσεις |
-| :---: | :---: |
-| <img src="screenshots/bg_07_dragon_boss_battle_el.webp" width="360" alt="Επική Μάχη με τον Δράκο Wyrm" /> | <img src="screenshots/bg_empty_pad_radial_build_menu.webp" width="360" alt="Κυκλικό Μενού σε Πέτρινη Βάση" /> |
+| <img src="screenshots/bg_v130_forge_en.png" width="380" alt="Bastion Forge Upgrades" /> | <img src="screenshots/bg_v130_daily_el.png" width="380" alt="7-Day Daily Supplies" /> |
 
 ---
 
