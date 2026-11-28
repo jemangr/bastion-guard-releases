@@ -1,28 +1,28 @@
 {
-  "version": "1.2.0",
-  "versionCode": 10200,
+  "version": "1.3.0",
+  "versionCode": 10300,
   "appName": "Bastion Guard",
   "packageName": "app.jemangr.bastionguard",
-  "releaseDate": "2026-11-22",
+  "releaseDate": "2026-11-28",
   "updateUrl": "https://raw.githubusercontent.com/jemangr/bastion-guard-releases/main/version.json",
   "downloadUrl": "https://github.com/jemangr/bastion-guard-releases/releases/latest/download/bastion-guard.apk",
   "releasesPageUrl": "https://github.com/jemangr/bastion-guard-releases/releases",
   "changelog": {
     "en": [
-      "Major Graphics Overhaul: Hand-painted cel-shaded towers, units, heroes, and monsters",
-      "Authentic carved timber & scroll HUD with Sir Valerius portrait card and Meteor ultimate",
-      "High-resolution battlefields with cobblestone paving, wheel ruts, and Bastion fortress gates",
-      "Screen Shake camera physics on Mortar impacts, Earth Shockwave, and Boss spawns",
-      "Directional ground shadows and breathing/walking micro-animations",
-      "Web Audio War Horn fanfare and critical strike sound effects"
+      "Tactical Battle Runes (Frost Nova & Meteor Strike) & Royal Scout Inspection",
+      "5 brand-new full-bleed painted battlefields (zero black bars or old vector maps)",
+      "Expanded 15-Chapter Campaign with Boss fights & Endless Horde mode",
+      "3 Playable Heroes: Sir Valerius, Archmage Lyra & Ranger Kaelen",
+      "Additive-glow dragon fire, jagged arcane lightning & seismic shockwave VFX",
+      "7-Day Garrison Supplies & upgraded Bastion Trilogy Showcase"
     ],
     "el": [
-      "Μεγάλη Αναβάθμιση Γραφικών: Χειροποίητα cel-shaded γραφικά για πύργους, μονάδες, ήρωα και ορδή",
-      "Αυθεντικά σκαλιστά ξύλινα πλαίσια HUD & κάρτα ήρωα Sir Valerius με δύναμη Meteor",
-      "High-resolution πεδία μαχών με καλντερίμι, ίχνη τροχών και πύλες κάστρου",
-      "Screen Shake σεισμική δόνηση οθόνης σε εκρήξεις και εμφάνιση bosses",
-      "Κατευθυντικές σκιές εδάφους και micro-animations αναπνοής/τρεξίματος",
-      "Ηχητική σάλπιγγα πολέμου (War Horn) και κρίσιμα χτυπήματα"
+      "Τακτικοί Ρούνοι Μάχης (Frost Nova & Meteor Strike) & Βασιλική Επιθεώρηση Προσκόπου",
+      "5 ολοκαίνουριοι ζωγραφιστοί χάρτες πλήρους οθόνης (τέλος οι μαύρες μπάρες)",
+      "Εκστρατεία 15 Κεφαλαίων με Boss μάχες & Ατέλειωτη Ορδή (Endless)",
+      "3 Διαθέσιμοι Ήρωες: Σερ Βαλέριος, Αρχιμάγισσα Λύρα & Τοξότης Κάελεν",
+      "Φωτεινά VFX φωτιάς δράκου, κεραυνών & σεισμικού κύματος",
+      "Εφόδια 7 Ημερών & αναβαθμισμένη παρουσίαση Τριλογίας Bastion"
     ]
   }
 }

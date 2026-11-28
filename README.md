@@ -1,14 +1,18 @@
 # 🛡️ Bastion Guard — Tactical Medieval Tower Defense
 
 <p align="center">
-  <img src="screenshots/icon-bastionguard.webp" width="128" alt="Bastion Guard Icon" style="border-radius: 26px;" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="screenshots/bg_07_dragon_boss_battle_el.webp" width="360" alt="Bastion Guard Dragon Boss Combat" style="border-radius: 16px;" />
+  <img src="screenshots/feature_graphic.webp" width="680" alt="Bastion Guard Feature Graphic" style="border-radius: 16px;" />
 </p>
 
 <p align="center">
-  <strong>Classic Tactical Tower Defense for Android</strong><br>
-  <em>Fortify chokepoints, command barracks stall squads, and unleash your movable Hero against mythic hordes!</em>
+  <img src="screenshots/icon-bastionguard.webp" width="128" alt="Bastion Guard Icon" style="border-radius: 26px;" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="screenshots/bg_v130_combat_dragon_el.png" width="360" alt="Bastion Guard Dragon Boss Combat" style="border-radius: 16px;" />
+</p>
+
+<p align="center">
+  <strong>15-Chapter Classic Tactical Tower Defense with 3 Heroes &amp; Dragon Bosses</strong><br>
+  <em>Fortify chokepoints across 5 painted realms, command barracks stall squads, and unleash Sir Valerius, Archmage Lyra &amp; Ranger Kaelen!</em>
 </p>
 
 <p align="center">
@@ -101,6 +105,18 @@ Always get the latest official Android APK build from this permanent direct link
 | 5. Αναμέτρηση με τον Δράκο Wyrm (Boss Wave) | 6. Κυκλικό Μενού & Πέτρινες Βάσεις |
 | :---: | :---: |
 | <img src="screenshots/bg_07_dragon_boss_battle_el.webp" width="360" alt="Επική Μάχη με τον Δράκο Wyrm" /> | <img src="screenshots/bg_empty_pad_radial_build_menu.webp" width="360" alt="Κυκλικό Μενού σε Πέτρινη Βάση" /> |
+
+---
+
+## 🏰 The Bastion Trilogy (`jemangr.app`)
+
+Bastion Guard is Part 1 of **The Bastion Trilogy**:
+
+- 🛡️ **[Bastion Guard](https://github.com/jemangr/bastion-guard-releases)** — Classic 15-chapter Medieval Tower Defense with 3 Heroes & Dragon Bosses
+- ⚔️ **[Reverse Siege](https://github.com/jemangr/reverse-siege-releases)** — 50-castle Inverted Tower Defense where you plot the siege flank
+- ⛏️ **[Bastion Breaker](https://github.com/jemangr/bastion-breaker-releases)** — Hybrid Idle-Merge Goblin Mining & Cavern Tower Siege
+
+Discover all apps & games at **[jemangr.app](https://jemangr.app)**!
 
 ---
 
