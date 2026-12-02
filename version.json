@@ -1,6 +1,6 @@
 {
-  "version": "1.3.1",
-  "versionCode": 10301,
+  "version": "1.3.2",
+  "versionCode": 10302,
   "appName": "Bastion Guard",
   "packageName": "app.jemangr.bastionguard",
   "releaseDate": "2026-12-03",
@@ -9,16 +9,16 @@
   "releasesPageUrl": "https://github.com/jemangr/bastion-guard-releases/releases",
   "changelog": {
     "en": [
-      "Fixed combat freeze when Barracks soldiers defeat enemies",
-      "Articulated 4-part walking & sword-swing animations for Sir Valerius and all Soldiers/Heroes (plus brand-new clean Militia & Paladin sprites)",
-      "Responsive mobile landscape top HUD so Settings & Codex icons always fit on screen",
-      "Bundled additive VFX sprites inside Android APK builds & hid inactive (0s) call-wave pill during active waves"
+      "Articulated 4-part walking & melee animations for Skeletons, Orcs, and Iron Trolls plus wing-flapping flight for Shadow Chimeras & the Wyrm Dragon",
+      "Clean full-body enemy artwork without rock/tree background artifacts",
+      "Fixed 7-Day Garrison Supplies modal layout on mobile landscape so claim buttons fit cleanly on screen and clicking today's card directly claims the reward",
+      "Use local calendar date for daily login reset and reduced APK update check interval to 5 minutes with cache-busting"
     ],
     "el": [
-      "Διόρθωση παγώματος στη μάχη όταν στρατιώτες του Barracks σκοτώνουν εχθρούς",
-      "Αρθρωτό animation βαδίσματος & χτυπήματος σπαθιού 4 μερών για τον Σερ Βαλέριο και όλους τους Στρατιώτες/Ήρωες (με νέα καθαρά sprites Militia & Paladin)",
-      "Responsive πάνω HUD σε landscape κινητά ώστε να χωράνε πάντα τα κουμπιά Ρυθμίσεων & Κανόνων",
-      "Συμπερίληψη των VFX sprites μέσα στο Android APK & απόκρυψη του κουμπιού κλήσης κύματος (0s) όσο τρέχει η μάχη"
+      "Αρθρωτό animation βαδίσματος & επίθεσης 4 μερών για Σκελετούς, Ορκ και Σιδερένια Τρολ + κίνηση φτερών στον αέρα για Χίμαιρες & Δράκο Boss",
+      "Καθαρά ολόσωμα sprites εχθρών χωρίς υπολείμματα πέτρας/δέντρων",
+      "Διόρθωση modal Εφοδίων Φρουράς 7 Ημερών σε οριζόντια κινητά ώστε να φαίνονται καθαρά τα κουμπιά λήψης και να λειτουργεί το κλικ απευθείας στη σημερινή κάρτα",
+      "Χρήση τοπικής ώρας για το καθημερινό δώρο και έλεγχος ενημερώσεων APK ανά 5 λεπτά με cache-busting"
     ]
   }
 }
