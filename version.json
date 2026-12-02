@@ -1,28 +1,24 @@
 {
-  "version": "1.3.0",
-  "versionCode": 10300,
+  "version": "1.3.1",
+  "versionCode": 10301,
   "appName": "Bastion Guard",
   "packageName": "app.jemangr.bastionguard",
-  "releaseDate": "2026-11-28",
+  "releaseDate": "2026-12-03",
   "updateUrl": "https://raw.githubusercontent.com/jemangr/bastion-guard-releases/main/version.json",
   "downloadUrl": "https://github.com/jemangr/bastion-guard-releases/releases/latest/download/bastion-guard.apk",
   "releasesPageUrl": "https://github.com/jemangr/bastion-guard-releases/releases",
   "changelog": {
     "en": [
-      "Tactical Battle Runes (Frost Nova & Meteor Strike) & Royal Scout Inspection",
-      "5 brand-new full-bleed painted battlefields (zero black bars or old vector maps)",
-      "Expanded 15-Chapter Campaign with Boss fights & Endless Horde mode",
-      "3 Playable Heroes: Sir Valerius, Archmage Lyra & Ranger Kaelen",
-      "Additive-glow dragon fire, jagged arcane lightning & seismic shockwave VFX",
-      "7-Day Garrison Supplies & upgraded Bastion Trilogy Showcase"
+      "Fixed combat freeze when Barracks soldiers defeat enemies",
+      "Articulated 4-part walking & sword-swing animations for Sir Valerius and all Soldiers/Heroes (plus brand-new clean Militia & Paladin sprites)",
+      "Responsive mobile landscape top HUD so Settings & Codex icons always fit on screen",
+      "Bundled additive VFX sprites inside Android APK builds & hid inactive (0s) call-wave pill during active waves"
     ],
     "el": [
-      "Τακτικοί Ρούνοι Μάχης (Frost Nova & Meteor Strike) & Βασιλική Επιθεώρηση Προσκόπου",
-      "5 ολοκαίνουριοι ζωγραφιστοί χάρτες πλήρους οθόνης (τέλος οι μαύρες μπάρες)",
-      "Εκστρατεία 15 Κεφαλαίων με Boss μάχες & Ατέλειωτη Ορδή (Endless)",
-      "3 Διαθέσιμοι Ήρωες: Σερ Βαλέριος, Αρχιμάγισσα Λύρα & Τοξότης Κάελεν",
-      "Φωτεινά VFX φωτιάς δράκου, κεραυνών & σεισμικού κύματος",
-      "Εφόδια 7 Ημερών & αναβαθμισμένη παρουσίαση Τριλογίας Bastion"
+      "Διόρθωση παγώματος στη μάχη όταν στρατιώτες του Barracks σκοτώνουν εχθρούς",
+      "Αρθρωτό animation βαδίσματος & χτυπήματος σπαθιού 4 μερών για τον Σερ Βαλέριο και όλους τους Στρατιώτες/Ήρωες (με νέα καθαρά sprites Militia & Paladin)",
+      "Responsive πάνω HUD σε landscape κινητά ώστε να χωράνε πάντα τα κουμπιά Ρυθμίσεων & Κανόνων",
+      "Συμπερίληψη των VFX sprites μέσα στο Android APK & απόκρυψη του κουμπιού κλήσης κύματος (0s) όσο τρέχει η μάχη"
     ]
   }
 }
